@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://br144jxb7ce6p"]
+
+[ext_resource type="Script" uid="uid://dgu3ywjwwuum0" path="res://scripts/game.gd" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://bd8red4e7y3wp" path="res://scenes/player.tscn" id="2_yqjtg"]
+
+[node name="Game" type="Node2D"]
+position = Vector2(2, 11)
+script = ExtResource("1_uwrxv")
+
+[node name="Player" parent="." instance=ExtResource("2_yqjtg")]
+position = Vector2(549, 594)
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]
+position = Vector2(550, 595)
+
+[node name="LaserContainer" type="Node2D" parent="."]
