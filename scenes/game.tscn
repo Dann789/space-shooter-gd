@@ -1,7 +1,8 @@
-[gd_scene load_steps=3 format=3 uid="uid://br144jxb7ce6p"]
+[gd_scene load_steps=4 format=3 uid="uid://br144jxb7ce6p"]
 
 [ext_resource type="Script" uid="uid://dgu3ywjwwuum0" path="res://scripts/game.gd" id="1_uwrxv"]
 [ext_resource type="PackedScene" uid="uid://bd8red4e7y3wp" path="res://scenes/player.tscn" id="2_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://dbt81h88rn1hn" path="res://scenes/enemy.tscn" id="3_lnu2h"]
 
 [node name="Game" type="Node2D"]
 position = Vector2(2, 11)
@@ -14,3 +15,7 @@ position = Vector2(549, 594)
 position = Vector2(550, 595)
 
 [node name="LaserContainer" type="Node2D" parent="."]
+
+[node name="Enemy" parent="." instance=ExtResource("3_lnu2h")]
+position = Vector2(543, 62)
+speed = 150
